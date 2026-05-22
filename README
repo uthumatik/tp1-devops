@@ -1,0 +1,5 @@
+docker compose up -d          # Démarre tout en arrière-plan
+docker compose down           # Arrête et supprime les containers
+docker compose build          # Rebuild les images
+docker compose logs -f        # Suit les logs
+docker compose ps             # Statut des services
